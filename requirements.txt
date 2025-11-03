@@ -1,0 +1,15 @@
+# Project dependencies
+# Packages used by `main.py`:
+# - speech_recognition: voice recognition
+# - pyttsx3: text-to-speech (sapi5 on Windows)
+# - newsapi-python: NewsApiClient
+# - google-generative-ai: Gemini API client
+# - python-dotenv: Environment variables
+# Note: PyAudio is optional / may be required by speech_recognition for microphone input.
+speechrecognition
+pyttsx3
+newsapi-python
+google-generative-ai
+python-dotenv
+# Optional (may be required for microphone support on some systems):
+# pyaudio
